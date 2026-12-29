@@ -1253,7 +1253,10 @@ function toggleFaq(el){el.classList.toggle("active")}
     btn.disabled=true;msg.textContent='שולחים...';msg.className='';
     sendLead(n,p)
     .then(function(){f.reset();msg.textContent='תודה! קיבלתי את הפרטים ואחזור אליכם בהקדם.';msg.className='ok'})
-    .catch(function(){msg.textContent='משהו השתבש בשליחה. אפשר לנסות שוב.';msg.className='err'})
+    .catch(function(){
+      try{var q=JSON.parse(localStorage.getItem('pending_leads')||'[]');q.push({n:n,p:p,page:PAGE,t:new Date().toISOString()});localStorage.setItem('pending_leads',JSON.stringify(q))}catch(x){}
+      var wa='https://wa.me/972544862135?text='+encodeURIComponent('שלום, השארתי פרטים בעמוד '+PAGE+' ואשמח לשיחת ייעוץ. שמי '+n+', טלפון '+p);
+      msg.innerHTML='לא הצלחנו לשלוח את הפרטים כרגע. אפשר לפנות אלינו ישירות בוואטסאפ: <a href="'+wa+'" target="_blank" rel="noopener" style="color:#15803d;font-weight:700;text-decoration:underline">לחצו כאן</a>, או בטלפון <a href="tel:+972544862135" style="font-weight:700">054-4862135</a>.';msg.className='err'})
     .then(function(){btn.disabled=false});
   });
 })();
