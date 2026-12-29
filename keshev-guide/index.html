@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מה באמת עומד מאחורי הפרעת הקשב?</title>
+  <meta name="robots" content="noindex,nofollow">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Google Font: Assistant -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+  <style>
+    body {
+      font-family: 'Assistant', sans-serif;
+    }
+    
+    /* Smooth Blob Animations */
+    @keyframes blob {
+      0% { transform: translate(0px, 0px) scale(1); }
+      33% { transform: translate(25px, -35px) scale(1.08); }
+      66% { transform: translate(-20px, 20px) scale(0.92); }
+      100% { transform: translate(0px, 0px) scale(1); }
+    }
+    .animate-blob {
+      animation: blob 12s infinite ease-in-out;
+    }
+    .animation-delay-2000 {
+      animation-delay: 3s;
+    }
+    .animation-delay-4000 {
+      animation-delay: 6s;
+    }
+
+    /* Accordion Custom Transitions */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+    }
+    .faq-item.active .faq-answer {
+      max-height: 1000px;
+      transition: max-height 0.6s ease-in-out;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#FAF5F0] text-slate-800 selection:bg-[#A0CBE8]/50 selection:text-[#3A6D8C] overflow-x-hidden">
+ 
+  <!-- Main Wrapper to prevent external builders from stretching the layout -->
+  <div class="mx-auto bg-[#FAF5F0] shadow-sm min-h-screen border-x border-[#A0CBE8]/10" style="max-width: 900px;">
+  
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-[#A0CBE8]/20 via-[#FAF5F0] to-[#FAF5F0] pt-12 pb-6 lg:pt-16 lg:pb-8">
+      <!-- Background Bubbles -->
+      <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-50">
+        <div class="absolute top-[-10%] left-[-5%] w-96 h-96 bg-[#FAF5F0] rounded-full filter blur-3xl opacity-80 animate-blob"></div>
+        <div class="absolute top-[15%] right-[-10%] w-80 h-80 bg-[#A0CBE8]/40 rounded-full filter blur-3xl opacity-60 animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[-10%] left-[10%] w-96 h-96 bg-[#E07A5F]/10 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-4000"></div>
+      </div>
+ 
+      <div class="mx-auto px-8 md:px-12 text-center" style="max-width: 800px;">
+        
+        <!-- Brand Logo -->
+        <div class="flex justify-center mb-6">
+          <div class="relative w-28 h-28 rounded-full overflow-hidden border-2 border-[#A0CBE8]/80 shadow-xl bg-[#FFFDF8] flex items-center justify-center p-1">
+            <img 
+              src="https://lh3.googleusercontent.com/d/1WkrCAG6LQqDRjUHU9EGMJssD-bdyS5SP"
+              alt="לוגו אימון מוח" 
+              class="w-full h-full object-cover scale-[1.38] -translate-y-[5%] rounded-full"
+              onerror="this.src='https://placehold.co/150x150/A0CBE8/3A6D8C?text=אימוח'"
+            />
+          </div>
+        </div>
+ 
+        <!-- Gift Tag -->
+        <div class="inline-flex items-center gap-2 bg-[#E07A5F]/10 text-[#E07A5F] px-4 py-1.5 rounded-full font-bold text-sm md:text-base mb-5 shadow-sm">
+          <i data-lucide="gift" class="w-4 h-4"></i>
+          מדריך ייחודי במתנה להורים
+        </div>
+
+        <!-- Silent WhatsApp Group Link -->
+        <div class="mb-8">
+          <a 
+            href="https://chat.whatsapp.com/KdqQxF1Ls1N2RzSCG0HT8G" 
+            target="_blank" 
+            class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm md:text-base py-2.5 px-5 rounded-xl shadow-md transition duration-200 transform hover:-translate-y-0.5"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            להצטרפות לקבוצת הווטסאפ השקטה של ההורים
+          </a>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="text-3xl md:text-4xl font-bold text-[#3A6D8C] leading-tight mb-4 mx-auto">
+          הילד שלכם חכם ומוכשר, אז למה כל משימה פשוטה מרגישה כמו מאבק קיומי?
+        </h1>
+
+        <!-- Secondary Subtitle -->
+        <p class="text-xl md:text-2xl font-bold text-[#E07A5F] mb-10 mx-auto leading-relaxed">
+          איך לעזור לילדים עם הפרעת קשב וקשיי למידה להירגע, לשפר את התפקוד ולהצליח בעזרת אימון מוחי - מדריך להורים.
+        </p>
+
+        <!-- Additional Intro Text -->
+        <p class="text-lg md:text-xl text-slate-600 mb-8 mx-auto leading-relaxed">
+          מדריך קצר להורים שרוצים להבין מה באמת קורה במוח של ילדים עם הפרעת קשב, לעשות סדר בין אפשרויות הטיפול השונות, ולהכיר גישה שפועלת ברמת המוח ולא רק ברמת ההתנהגות.
+        </p>
+
+        <!-- Initial Empathy & Reality Check Box -->
+        <div class="bg-[#FFFDF8] p-6 md:p-8 rounded-3xl shadow-md border-r-4 border-[#E07A5F] mx-auto text-right mb-12 transition duration-300 hover:shadow-lg">
+          <div class="space-y-4 text-slate-700 text-lg md:text-xl leading-relaxed">
+            <p>
+              <strong>זה מתחיל באבחון...</strong> עשיתם אבחון מוקסו, דידקטי או פסיכודידקטי, ויש אבחנה ברורה של הפרעת קשב ואולי גם לקות למידה כלשהי. בטח גם קיבלתם המלצה או מרשם לטיפול תרופתי כמו ריטלין, קונצרטה, אטנט או ויואנס. 
+            </p>
+            <p class="text-[#3A6D8C] font-semibold bg-[#A0CBE8]/10 p-3 rounded-xl">
+              ועכשיו אתם מתלבטים: להתחיל טיפול תרופתי? לחכות? לחפש משהו אחר? ואולי הילד שלכם כבר לוקח טיפול תרופתי, אבל זה עדיין לא מרגיש "פתור" באמת ביומיום.
+            </p>
+            <p>
+              יש תופעות לוואי, התנגדויות סביב הלקיחה, חוסר תיאבון זמני, ריבאונדים ומריבות בלתי פוסקות בבית. בבית הספר הם עוד מצליחים "להחזיק מעמד", אבל בבית אחר הצהריים הכל מתפרץ ונהיה קשה מאוד.
+            </p>
+            <p class="text-[#E07A5F] font-bold text-xl pt-3 border-t border-slate-100">
+              אם התחושות האלו מוכרות לכם מקרוב — דעו שאתם ממש לא לבד.
+            </p>
+          </div>
+        </div>
+
+        <!-- Table of Contents (TOC) -->
+        <div class="bg-[#FAF5F0] p-6 md:p-8 rounded-3xl shadow-sm border border-[#A0CBE8]/40 mx-auto text-right mb-4 relative z-10">
+          <h2 class="text-xl md:text-2xl font-bold text-[#3A6D8C] mb-5">מה תמצאו במדריך:</h2>
+          <ul class="space-y-4">
+            <li>
+              <a href="#personal-journey" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">מהסיפור האישי לדרך מקצועית</span>
+              </a>
+            </li>
+            <li>
+              <a href="#principles" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">5 עקרונות להבנת הפרעת קשב</span>
+              </a>
+            </li>
+            <li>
+              <a href="#behavioral" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">למה טיפול התנהגותי לא תמיד מספיק?</span>
+              </a>
+            </li>
+            <li>
+              <a href="#neurofeedback" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">כיצד אימון מוחי יכול לסייע בשיפור הקשב והוויסות?</span>
+              </a>
+            </li>
+            <li>
+              <a href="#explanation" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">הסבר קצר על אימון מוחי (נוירופידבק)</span>
+              </a>
+            </li>
+            <li>
+              <a href="#faq" class="flex items-center gap-3 text-slate-700 hover:text-[#E07A5F] font-semibold text-xl transition group">
+                <i data-lucide="chevron-left" class="w-5 h-5 text-[#A0CBE8] group-hover:text-[#E07A5F] transition-transform group-hover:-translate-x-1"></i>
+                <span class="underline decoration-slate-300 underline-offset-4 group-hover:decoration-[#E07A5F]">שאלות נפוצות</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Journey Section -->
+    <section id="personal-journey" class="scroll-mt-12 pt-6 pb-10 px-8 md:px-12 mx-auto text-right" style="max-width: 800px;">
+      <div class="flex flex-col sm:flex-row gap-6 md:gap-8 items-start">
+        <!-- Text Content -->
+        <div class="flex-1 space-y-4 text-slate-700 leading-relaxed text-lg md:text-xl">
+          <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-4 pr-3 border-r-4 border-[#E07A5F]">
+            מהסיפור האישי לדרך מקצועית
+          </h3>
+          <p>
+            שמי גל לייב (M.A), והחיבור שלי לעולם האימון המוחי התחיל דווקא בבית. כאמא לילדה שהתמודדה עם קשיי קשב ולקויות למידה, חיפשתי דרכים לעזור לה. לאחר שניסינו גישות שונות, נחשפתי לנוירופידבק ולאפשרות לעבוד ישירות עם מנגנוני הפעילות והוויסות של המוח.
+          </p>
+          <p>
+            לאחר כשלושה חודשי אימון ראיתי אצל בתי שינויים משמעותיים: שיפור בקשב, במהירות הקריאה וביכולת הוויסות הרגשי והפיזי.
+          </p>
+          <p>
+            החוויה האישית הזו הפכה לבסיס הדרך המקצועית שלי. כיום, בעבודתי עם ילדים ומשפחות בקליניקה, אני משלבת ידע מקצועי, ניסיון קליני וגישה אישית, במטרה לסייע לכל ילד לשפר את יכולות הוויסות, הקשב והתפקוד שלו – ולממש את הפוטנציאל שלו.
+          </p>
+        </div>
+        
+        <!-- Personal Image -->
+        <div class="shrink-0 w-36 sm:w-48 mx-auto sm:mx-0 mt-2">
+          <div class="relative rounded-2xl overflow-hidden shadow-md border-2 border-[#A0CBE8]/40 group">
+            <div class="absolute inset-0 bg-[#3A6D8C]/5 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+            <img
+              src="https://lh3.googleusercontent.com/d/1sf8XOwQ8F0jGnUO_SkKqPhZaye3m3N4x"
+              alt="גל לייב" 
+              class="w-full aspect-square object-cover transform group-hover:scale-105 transition-transform duration-500 ease-in-out"
+              onerror="this.src='https://placehold.co/300x300/A0CBE8/3A6D8C?text=גל+לייב'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Box 1 -->
+    <div class="mx-auto px-8 md:px-12 pb-8" style="max-width: 800px;">
+      <div class="bg-[#A0CBE8]/20 rounded-2xl p-5 shadow-sm border border-[#A0CBE8]/30 flex flex-col items-center justify-center text-center space-y-2 mx-auto transition-shadow hover:shadow-md" style="max-width: 550px; margin: 0 0 0 auto;">
+        <h4 class="font-bold text-[#3A6D8C] text-base md:text-lg">רוצים להבין איך אפשר לעזור לילד שלכם?</h4>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          אשמח להכיר, להקשיב ולבדוק יחד האם התהליך יכול להתאים לו.
+        </p>
+        <a href="#consult" onclick="openConsult(event)" class="inline-block bg-[#E07A5F] hover:bg-[#c66248] text-white font-bold py-2 px-5 text-sm rounded-xl transition shadow-sm transform hover:-translate-y-0.5 mt-1">
+          לתיאום שיחת ייעוץ ראשונית ללא עלות – לחצו כאן
+        </a>
+      </div>
+    </div>
+
+    <!-- Key Principles Section -->
+    <section id="principles" class="scroll-mt-12 pt-10 pb-10 px-8 md:px-12 mx-auto text-right" style="max-width: 800px;">
+      
+      <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-6 pr-3 border-r-4 border-[#E07A5F]">
+        5 עקרונות להבנת הפרעת קשב
+      </h3>
+
+      <div class="space-y-6">
+        <!-- Item 1 -->
+        <div class="space-y-1.5">
+          <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] flex items-center gap-2">
+            <span class="bg-[#3A6D8C]/10 text-[#3A6D8C] w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">1</span>
+            האבחון חשוב – אבל הוא רק תחילת הדרך
+          </h4>
+          <p class="text-slate-700 leading-relaxed text-lg md:text-xl">
+            האבחון נותן שם לקושי והבנה ראשונית, אך <strong class="text-[#E07A5F]">הוא לא פותר אותו.</strong> זו הסיבה שגם אחרי האבחון, הורים רבים מגלים שהקושי בהתארגנות, בשיעורי הבית, בוויסות הרגשי או ביחסים בבית עדיין נשאר — גם במידה והילד נעזר בטיפול תרופתי.
+          </p>
+        </div>
+
+        <div class="border-t border-slate-200/55"></div>
+
+        <!-- Item 2 -->
+        <div class="space-y-2">
+          <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] flex items-center gap-2">
+            <span class="bg-[#3A6D8C]/10 text-[#3A6D8C] w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">2</span>
+            הפרעת קשב היא הרבה יותר מקושי להתרכז
+          </h4>
+          <p class="text-slate-700 leading-relaxed text-lg md:text-xl">
+            אצל הרבה ילדים הקושי המרכזי בכלל לא נראה כמו "חוסר קשב" טיפוסי של בהייה או ריחופים. הוא מתבטא בהתנהגויות יומיומיות אחרות שגורמות לתסכול רב: <strong>דחיינות, שכחנות, התפרצויות כעס, קושי להתחיל משימות, חוסר ארגון ותסכול מהיר.</strong>
+          </p>
+          <p class="text-slate-700 leading-relaxed text-lg md:text-xl pt-1">
+            לכן לפעמים הילד נראה כאילו הוא <span class="text-[#E07A5F] font-semibold">"לא מנסה מספיק"</span>, כשבפועל הוא פשוט מתאמץ הרבה יותר ממה שנראה לעין מבחוץ, תוך כדי מלחמה תמידית עם מערכת עצבים לא מאוזנת.
+          </p>
+        </div>
+
+        <div class="border-t border-slate-200/55"></div>
+
+        <!-- Item 3 -->
+        <div class="space-y-1.5">
+          <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] flex items-center gap-2">
+            <span class="bg-[#3A6D8C]/10 text-[#3A6D8C] w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">3</span>
+            אין פתרון אחד שמתאים לכולם
+          </h4>
+          <p class="text-slate-700 leading-relaxed text-lg md:text-xl">
+            הורים רבים מחפשים את הפתרון המושלם או ה"נכון" באופן גורף. אבל בפועל, יש ילדים שמרוצים מאוד מהטיפול התרופתי, יש הורים שמפיקים המון מהדרכת הורים ממוקדת, ויש כאלה שזקוקים להוראה מתקנת. מנגד, ילדים רבים מפיקים תועלת עצומה דווקא מאימון מוחי ייעודי.
+          </p>
+          <p class="text-[#3A6D8C] font-bold text-lg md:text-xl">
+            המטרה היא לא למצוא את הטיפול שכולם ממליצים עליו, אלא למצוא את מה שהכי מתאים ומיטיב עם הילד שלכם.
+          </p>
+        </div>
+
+        <div class="border-t border-slate-200/55"></div>
+
+        <!-- Item 4 -->
+        <div class="space-y-1.5">
+          <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] flex items-center gap-2">
+            <span class="bg-[#3A6D8C]/10 text-[#3A6D8C] w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">4</span>
+            הקושי של הילד משפיע על כל המשפחה
+          </h4>
+          <p class="text-slate-700 leading-relaxed text-lg md:text-xl">
+            אחד הדברים שפחות מדברים עליהם בגילוי לב הוא המחיר הכבד שכל הבית משלם: המאבקים היומיומיים, התזכורות המעייפות והחזרתיות, רגעי הכעס ותחושות האשם וחוסר האונים שמתעוררות אצלכם. 
+          </p>
+          <div class="text-[#3A6D8C] font-bold text-lg md:text-xl bg-[#3A6D8C]/5 p-4 rounded-xl border border-[#3A6D8C]/20 shadow-sm leading-relaxed mt-2">
+            אם אתם מרגישים מותשים מתוסכלים או שחוקים לפעמים דעו שאתם נורמליים לחלוטין ומרבית ההורים לילדים עם הפרעת קשב חווים בדיוק את אותם הרגשות.
+          </div>
+        </div>
+
+        <div class="border-t border-slate-200/55"></div>
+
+        <!-- Item 5 -->
+        <div class="space-y-1.5 relative">
+          <div class="flex flex-col md:flex-row gap-6 items-start justify-between">
+            <div class="flex-1 space-y-1.5">
+              <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] flex items-center gap-2">
+                <span class="bg-[#3A6D8C]/10 text-[#3A6D8C] w-7 h-7 rounded-full flex items-center justify-center text-sm shrink-0">5</span>
+                אפשר לעזור לילד, גם אם הדרך עדיין לא ברורה לכם
+              </h4>
+              <p class="text-slate-700 leading-relaxed text-lg md:text-xl">
+                אחד הכללים החשובים ביותר הוא שאתם <strong class="text-[#3A6D8C]">לא חייבים לדעת ולהבין הכל מיד.</strong> לא חייבים לקבל את כל ההחלטות הגדולות והגורליות השבוע, ולא צריך להיכנס ללחץ. הצעד הכי בריא הוא פשוט להמשיך לחקור, לשאול שאלות ולבחון את האפשרויות הזמינות בצורה מסודרת ורגועה.
+              </p>
+            </div>
+            <!-- Single Girl GIF aligned with the exact top of heading 5, reduced by 10% -->
+            <div class="w-full md:w-44 flex-shrink-0 self-center md:self-start mt-4 md:mt-0">
+              <div class="relative w-full rounded-2xl overflow-hidden shadow-md border-2 border-[#A0CBE8]/40 group">
+                <div class="absolute inset-0 bg-[#3A6D8C]/5 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+                <img
+                  src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3hmb3F3N2dqY2N0bHJtMXVpYzMybWVlcTdqMzJuNDNsNjBkdXE2eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/oA67LWdcwAjFqzveZ2/giphy.gif"
+                  alt="גיף ילדה" 
+                  class="w-full aspect-square object-cover transform group-hover:scale-105 transition-transform duration-500 ease-in-out"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="mx-auto px-8 md:px-12" style="max-width: 800px;"><div class="border-t border-[#A0CBE8]/40"></div></div>
+
+    <!-- Section: למה טיפול התנהגותי לא תמיד מספיק? -->
+    <section id="behavioral" class="scroll-mt-12 pt-10 pb-12 bg-[#FAF5F0] text-slate-800 px-8 md:px-12 mx-auto text-right" style="max-width: 800px;">
+      <div class="mx-auto">
+        <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-8 pr-3 border-r-4 border-[#E07A5F]">
+          למה טיפול התנהגותי לא תמיד מספיק?
+        </h3>
+        <div class="space-y-5 text-slate-700 text-lg md:text-xl leading-relaxed">
+          <p>
+            הורים רבים עושים את כל מה שצריך.
+          </p>
+          <p>
+            הם פונים לאבחון, מקבלים הדרכה, נעזרים בטיפולים שונים ומשקיעים זמן, אנרגיה ומשאבים כדי לעזור לילד שלהם. רבים מהדברים האלו אכן חשובים ומועילים. הם מעניקים לילד כלים, אסטרטגיות, תמיכה רגשית ודרכי התמודדות.
+          </p>
+          
+          <div class="bg-[#3A6D8C]/5 p-5 rounded-2xl border-r-4 border-[#3A6D8C] shadow-sm text-right">
+            <p class="font-semibold text-[#3A6D8C] leading-relaxed">
+              אבל לעיתים נוצר פער בין מה שהילד יודע שהוא צריך לעשות לבין מה שהוא מצליח ליישם בפועל.
+            </p>
+          </div>
+
+          <p>
+            הוא מבין את ההסבר, הוא רוצה להצליח, והוא אפילו יודע בדיוק מה מצופה ממנו, ובכל זאת, ברגע האמת הקשב בורח, המשימה ננטשת או התסכול משתלט.
+          </p>
+          <p>
+            אחת הסיבות לכך היא שחלק גדול מההתערבויות פועל ברמת המודעות, החשיבה וההתנהגות. הן מלמדות את הילד מה לעשות.
+          </p>
+          <p>
+            אבל כאשר המוח מתקשה לווסת קשב, התמדה ושליטה עצמית לאורך זמן, <span class="text-[#E07A5F] font-bold">הידע לבדו לא תמיד מספיק.</span>
+          </p>
+          
+          <p class="font-normal text-slate-700 text-lg md:text-xl pt-1 leading-relaxed">
+            כאן נכנסת לתמונה שאלה נוספת: מה קורה כאשר עובדים לא רק על ההתנהגות וההרגלים, <strong class="text-[#3A6D8C]">אלא גם על האופן שבו המוח עצמו מתפקד?</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="mx-auto px-8 md:px-12" style="max-width: 800px;"><div class="border-t border-[#A0CBE8]/40"></div></div>
+
+    <!-- Explanation & Comparison Section -->
+    <section id="neurofeedback" class="scroll-mt-12 pt-10 pb-8 bg-[#FAF5F0] text-slate-800 px-8 md:px-12 mx-auto relative text-right" style="max-width: 800px;">
+      <div class="mx-auto">
+        
+        <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-8 pr-3 border-r-4 border-[#E07A5F]">
+          כיצד אימון מוחי יכול לסייע בשיפור הקשב והוויסות?
+        </h3>
+
+        <div class="space-y-5 text-slate-700 text-lg md:text-xl leading-relaxed text-right">
+          <p>
+            הפרעת קשב אינה קשורה רק להתנהגות או לכוח רצון. היא קשורה גם לאופן שבו המוח מנהל תהליכים כמו קשב, ויסות עצמי, שליטה בדחפים והתארגנות.
+          </p>
+          <p>
+            גישות רבות מסייעות לילדים באמצעות הקניית אסטרטגיות, הרגלים וכלים להתמודדות ביומיום. כלים אלה יכולים להיות משמעותיים מאוד, אך לעיתים ילדים מתקשים ליישם אותם באופן עקבי, במיוחד כאשר הקשב והוויסות עדיין מהווים אתגר.
+          </p>
+          <p class="font-bold text-[#3A6D8C] bg-[#A0CBE8]/10 p-5 rounded-xl border-r-4 border-[#3A6D8C]">
+            נוירופידבק הוא גישה שונה.
+          </p>
+          <p>
+            בניגוד לגישות המתמקדות בעיקר בלימוד אסטרטגיות התנהגותיות, נוירופידבק מתמקד באימון מערכת העצבים עצמה ומשפר את תהליכי הקשב והוויסות עצמם באמצעות משוב בזמן אמת. עבור חלק מהילדים, גישה זו יכולה להקל על היכולת ליישם בהמשך את הכלים והאסטרטגיות שהם לומדים בתחומים אחרים.
+          </p>
+        </div>
+
+        <!-- מה עושים באימון -->
+        <div class="text-right text-slate-700 leading-relaxed text-lg md:text-xl space-y-4 mt-10 border-r-4 border-[#A0CBE8] pr-4">
+          <p class="font-bold text-[#3A6D8C] text-xl md:text-2xl mb-2">מה עושים באימון?</p>
+          <p>במהלך האימון משלבים מספר טכניקות שמטרתן לסייע למוח לשפר את יכולות הוויסות, הקשב והריכוז:</p>
+          <ul class="list-disc list-inside space-y-2 mt-2">
+            <li><strong>טכניקות נשימה והרפיה</strong> – תרגול המסייע להרגיע את הגוף, להפחית מתח ולשפר את היכולת לווסת את רמת העוררות.</li>
+            <li><strong>אימון HEG</strong> – אימון המבוסס על מדידת שינויים בזרימת הדם ובאספקת החמצן לאזור הקדמי של המוח, במטרה לשפר את יכולות הוויסות והתפקוד של אזור זה.</li>
+            <li><strong>אימון EEG</strong> – הילד חובש כובע חיישנים קליל ולא פולשני, המודד את הפעילות החשמלית של המוח. במהלך האימון הוא צופה בסרט: כשהמוח מייצר דפוסי פעילות רצויים, הסרט ממשיך לפעול בצורה חלקה, וכאשר הפעילות משתנה הסרט נעשה כהה יותר. כך המוח מקבל משוב בזמן אמת ומתרגל לווסת את פעילותו.</li>
+          </ul>
+          <p class="font-bold text-[#3A6D8C] text-xl mt-6 pt-4 border-t border-slate-200">תוך כמה זמן רואים שינוי בבית או בבית הספר?</p>
+          <p>שינויים התנהגותיים מתחילים להיראות בדרך כלל לאחר כ-10 עד 15 מפגשים. כדי לקבע את ההישגים ולהבטיח שהשינוי יישאר לטווח ארוך, תוכנית אימון מקיפה נמשכת בדרך כלל בין 30 ל-40 מפגשים.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Box 2 -->
+    <div class="mx-auto px-8 md:px-12 pb-8" style="max-width: 800px;">
+      <div class="bg-[#A0CBE8]/20 rounded-2xl p-5 shadow-sm border border-[#A0CBE8]/30 flex flex-col items-center justify-center text-center space-y-2 mx-auto transition-shadow hover:shadow-md" style="max-width: 550px; margin: 0 auto;">
+        <h4 class="font-bold text-[#3A6D8C] text-base md:text-lg">רוצים להבין איך אפשר לעזור לילד שלכם?</h4>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          אשמח להכיר, להקשיב ולבדוק יחד האם התהליך יכול להתאים לו.
+        </p>
+        <a href="#consult" onclick="openConsult(event)" class="inline-block bg-[#E07A5F] hover:bg-[#c66248] text-white font-bold py-2 px-5 text-sm rounded-xl transition shadow-sm transform hover:-translate-y-0.5 mt-1">
+          לתיאום שיחת ייעוץ ראשונית ללא עלות – לחצו כאן
+        </a>
+      </div>
+    </div>
+
+    <!-- Educational Explanation & Embedded Video Player -->
+    <section id="explanation" class="scroll-mt-12 pt-8 pb-12 bg-[#FAF5F0] text-right font-medium px-8 md:px-12 mx-auto" style="max-width: 800px;">
+      <div class="mx-auto">
+        <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-4 pr-3 border-r-4 border-[#E07A5F]">
+          הסבר קצר על אימון מוחי (נוירופידבק)
+        </h3>
+        <p class="text-slate-700 mb-8 text-lg md:text-xl leading-relaxed">
+          הרבה הורים שומעים את המושג "נוירופידבק" או "אימון המוח" ולא באמת מבינים מה זה אומר בפועל. הסרטון הקצר והאינטראקטיבי הבא יעשה לכם סדר, בלי מונחים מסובכים ובלי הבטחות ריקות.
+        </p>
+
+        <!-- Video Wrapper Container -->
+        <div class="relative w-full max-w-lg mx-auto rounded-3xl overflow-hidden shadow-xl border-4 border-[#A0CBE8] bg-slate-900 mb-2">
+          <iframe 
+            src="https://player.vimeo.com/video/1200869793?title=0&byline=0&portrait=0&loop=1" 
+            class="w-full aspect-video rounded-2xl" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="scroll-mt-12 pb-16 pt-2 bg-[#FAF5F0] px-8 md:px-12 mx-auto text-right" style="max-width: 800px;">
+      <div class="mx-auto">
+        <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] mb-8 pr-3 border-r-4 border-[#E07A5F]">
+          שאלות נפוצות
+        </h3>
+
+        <div class="space-y-4">
+          <!-- FAQ 1 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>איך משנים את פעילות המוח?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                הילד חובש כובע חיישנים קליל ולא פולשני שרק מודד ורושם את גלי המוח שלו. במהלך האימון הוא צופה בסרט כשהוא מרוכז - הסרט רץ בצורה חלקה. כשרמת הריכוז יורדת המסך הופך לכהה יותר. לאחר מספר אימונים המוח לומד כיצד לשנות את עצמו. כאשר מתרגלים זאת מספר פעמים, המוח יוכל לשחזר את הדפוס הזה ביומיום.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>האם זה בטוח או שיש לזה קרינה או השפעה מזיקה?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                זה בטוח לחלוטין! החיישנים אינם מחדירים שום קרינה או חומר אל תוך המוח. הם מתפקדים אך ורק כמכשיר "מקשיב" (כמו סטטוסקופ) שרק מודד את הפעילות החשמלית הטבעית של המוח.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>מאיזה גיל אפשר להתחיל את האימון?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                האימונים מתאימים במיוחד לילדים החל מגיל 7 ומעלה, ועד לבני נוער ומבוגרים. בגילאים אלו מערכת העצבים כבר מספיק בשלה כדי להפיק את המרב מהלמידה המוחית בצורה משמעותית ויציבה.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>תוך כמה זמן רואים שינוי בבית או בבית הספר?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                שינויים התנהגותיים מתחילים להיראות בדרך כלל לאחר כ-10 עד 15 מפגשים. כדי לקבע את ההישגים ולהבטיח שהשינוי יישאר לטווח ארוך, תוכנית אימון מקיפה נמשכת בדרך כלל בין 30 ל-40 מפגשים.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>האם כל ילד שיודע מה צריך לעשות באמת מסוגל לבצע?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                לא. אצל ילדים רבים עם הפרעת קשב קיים פער בין הידיעה לבין היכולת לבצע. הקושי אינו בהבנת המשימה אלא בתפקודים הניהוליים, האחראים על תכנון, התחלת משימות, התמדה וארגון.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>האם אפשר לשפר את התפקודים הניהוליים?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                כן. בהתאם למקור הקושי ניתן לשלב אסטרטגיות למידה, הדרכת הורים, התאמות בבית הספר, טיפול תרופתי במידת הצורך, וכן התערבויות כמו נוירופידבק וביופידבק כחלק מתוכנית טיפול מותאמת אישית. שילוב הגישות וההתאמה האישית הם המפתח להשגת התוצאות הטובות ביותר.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 7 -->
+          <div class="faq-item bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden transition">
+            <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-right font-bold text-slate-800 text-lg md:text-xl flex justify-between items-center gap-4 hover:text-[#3A6D8C] focus:outline-none transition">
+              <span>האם זה סותר טיפול תרופתי?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#3A6D8C] transition-transform duration-300 shrink-0"></i>
+            </button>
+            <div class="faq-answer px-5 text-slate-600 text-base md:text-lg leading-relaxed">
+              <div class="pb-5">
+                ממש לא. נוירופידבק אינו סותר טיפול תרופתי. הורים רבים משלבים בין השניים. עבור אחרים זהו פיתרון עבור ילדים שאינם מגיבים היטב לטיפול התרופתי או סובלים מתופעות לוואי. כל שינוי במינון תרופתי נעשה אך ורק בתיאום מול הרופא המטפל.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer class="bg-[#FAF5F0] pt-12">
+      <!-- Contact Box 3 -->
+      <div class="mx-auto px-8 md:px-12 pb-10" style="max-width: 800px;">
+        <div class="bg-[#A0CBE8]/20 rounded-2xl p-5 md:p-6 shadow-sm border border-[#A0CBE8]/30 flex flex-col-reverse sm:flex-row items-center gap-6 md:gap-8 mx-auto transition-shadow hover:shadow-md" style="max-width: 700px; margin: 0 auto;">
+          <div class="flex-1 flex flex-col items-center justify-center text-center space-y-3">
+            <h4 class="font-bold text-[#3A6D8C] text-xl md:text-2xl">רוצים להבין איך אפשר לעזור לילד שלכם?</h4>
+            <p class="text-slate-600 text-lg leading-relaxed">
+              אשמח להכיר, להקשיב ולבדוק יחד האם התהליך יכול להתאים לו.
+            </p>
+            <a href="#consult" onclick="openConsult(event)" class="inline-block bg-[#E07A5F] hover:bg-[#c66248] text-white font-bold py-3 px-6 text-lg rounded-xl transition shadow-sm transform hover:-translate-y-0.5 mt-2">
+              לתיאום שיחת ייעוץ ראשונית ללא עלות – לחצו כאן
+            </a>
+          </div>
+          <div class="shrink-0 self-center">
+            <img
+              src="https://cdn.midjourney.com/0b7422c1-7121-448a-bd79-d519152f7f3c/0_3.png"
+              alt="ילד מתבונן"
+              class="w-36 h-36 md:w-40 md:h-40 object-cover rounded-xl shadow-sm"
+            />
+          </div>
+        </div>
+      </div>
+      
+      <!-- Blue Bottom Ribbon -->
+      <div class="bg-[#3A6D8C] py-8 px-6 text-center">
+        <div class="mx-auto flex flex-col items-center justify-center gap-3" style="max-width: 800px;">
+          <i data-lucide="heart" class="w-6 h-6 text-[#E07A5F]"></i>
+          <p class="text-base md:text-lg text-slate-100 font-medium tracking-wide">
+            © כל הזכויות שמורות. נוצר באהבה למען ילדים והורים שרוצים לממש את מלוא הפוטנציאל ביומיום.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Accordion Logic
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      
+      // Toggle current accordion
+      item.classList.toggle('active');
+    }
+  </script>
+
+<!-- Embedded consultation form (replaces links to ravpage call1) -->
+<style>
+#consult-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(30,41,59,.55);align-items:center;justify-content:center;padding:16px;direction:rtl;font-family:'Assistant',sans-serif}
+#consult-modal.open{display:flex}
+#consult-box{background:#FFFDF8;border-radius:20px;max-width:420px;width:100%;padding:28px 24px;box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;text-align:right}
+#consult-box h3{color:#3A6D8C;font-size:22px;font-weight:700;margin:0 0 6px}
+#consult-box p.sub{color:#64748b;font-size:14px;margin:0 0 16px}
+#consult-box label{display:block;font-size:14px;font-weight:600;color:#334155;margin-bottom:4px}
+#consult-box input[type=text],#consult-box input[type=tel]{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:12px;font-size:16px;margin-bottom:14px;background:#fff;box-sizing:border-box}
+#consult-box button.send{width:100%;background:#E07A5F;color:#fff;font-weight:700;border:0;border-radius:12px;padding:13px;font-size:16px;cursor:pointer}
+#consult-box button.send:disabled{opacity:.6}
+#consult-box .x{position:absolute;top:10px;left:14px;background:none;border:0;font-size:26px;color:#64748b;cursor:pointer}
+#consult-msg{margin-top:12px;font-size:15px;text-align:center}
+#consult-msg.ok{color:#15803d;font-weight:700}#consult-msg.err{color:#b91c1c}
+#consult-box .hp{position:absolute;left:-9999px;opacity:0}
+</style>
+<div id="consult-modal" role="dialog" aria-modal="true" aria-labelledby="consult-title">
+  <div id="consult-box">
+    <button type="button" class="x" aria-label="סגירה" onclick="closeConsult()">&times;</button>
+    <h3 id="consult-title">תיאום שיחת ייעוץ ללא עלות</h3>
+    <p class="sub">משאירים שם וטלפון ואחזור אליכם בהקדם.</p>
+    <form id="consult-form" novalidate>
+      <label for="cs-name">שם *</label>
+      <input id="cs-name" type="text" autocomplete="name">
+      <label for="cs-phone">טלפון *</label>
+      <input id="cs-phone" type="tel" autocomplete="tel" inputmode="tel">
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="send">שליחה</button>
+      <div id="consult-msg" role="status"></div>
+    </form>
+  </div>
+</div>
+<script>
+(function(){
+  /* אותו מנגנון כמו טופס האתר (form.js): formsubmit.co אל כתובת המייל. להחלפה, לשנות כאן בלבד */
+  var EMAIL="info@galileib.com", PAGE="המדריך החינמי על הפרעת קשב";
+  var m=document.getElementById('consult-modal'),f=document.getElementById('consult-form'),msg=document.getElementById('consult-msg');
+  var btn=f.querySelector('button.send');
+  window.openConsult=function(e){if(e)e.preventDefault();msg.textContent='';msg.className='';m.classList.add('open');setTimeout(function(){document.getElementById('cs-name').focus()},50)};
+  window.closeConsult=function(){m.classList.remove('open')};
+  m.addEventListener('click',function(e){if(e.target===m)closeConsult()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeConsult()});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(f.elements['website'].value)return;
+    var n=document.getElementById('cs-name').value.trim(),p=document.getElementById('cs-phone').value.trim();
+    if(!n||p.replace(/\D/g,'').length<9){msg.textContent='נא למלא שם וטלפון תקין.';msg.className='err';return}
+    btn.disabled=true;msg.textContent='שולחים...';msg.className='';
+    fetch("https://formsubmit.co/ajax/"+encodeURIComponent(EMAIL),{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({"שם":n,"טלפון":p,"עמוד":PAGE,"_subject":"פנייה חדשה: תיאום שיחת ייעוץ ("+PAGE+")","_captcha":"false","_template":"table"})})
+    .then(function(r){if(!r.ok)throw 0;return r.json()})
+    .then(function(){f.reset();msg.textContent='תודה! קיבלתי את הפרטים ואחזור אליכם בהקדם.';msg.className='ok'})
+    .catch(function(){msg.textContent='משהו השתבש בשליחה. אפשר לנסות שוב.';msg.className='err'})
+    .then(function(){btn.disabled=false});
+  });
+})();
+</script>
+</body>
+</html>
