@@ -630,6 +630,17 @@
   var EMAIL="info@galileib.com", PAGE="המדריך החינמי על הפרעת קשב";
   var m=document.getElementById('consult-modal'),f=document.getElementById('consult-form'),msg=document.getElementById('consult-msg');
   var btn=f.querySelector('button.send');
+  var WEB3KEY=""; /* מפתח Web3Forms: להדביק כאן כשמתקבל. כל עוד ריק, משתמשים ב-FormSubmit */
+  function sendLead(n,p){
+    if(WEB3KEY){
+      return fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({access_key:WEB3KEY,subject:"פנייה חדשה: תיאום שיחת ייעוץ ("+PAGE+")",from_name:"אתר נוירופידבק קליניק","שם":n,"טלפון":p,"עמוד":PAGE})})
+      .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;return j});
+    }
+    return fetch("https://formsubmit.co/ajax/"+encodeURIComponent(EMAIL),{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({"שם":n,"טלפון":p,"עמוד":PAGE,"_subject":"פנייה חדשה: תיאום שיחת ייעוץ ("+PAGE+")","_captcha":"false","_template":"table"})})
+    .then(function(r){if(!r.ok)throw 0;return r.json()});
+  }
   window.openConsult=function(e){if(e)e.preventDefault();msg.textContent='';msg.className='';m.classList.add('open');setTimeout(function(){document.getElementById('cs-name').focus()},50)};
   window.closeConsult=function(){m.classList.remove('open')};
   m.addEventListener('click',function(e){if(e.target===m)closeConsult()});
@@ -640,9 +651,7 @@
     var n=document.getElementById('cs-name').value.trim(),p=document.getElementById('cs-phone').value.trim();
     if(!n||p.replace(/\D/g,'').length<9){msg.textContent='נא למלא שם וטלפון תקין.';msg.className='err';return}
     btn.disabled=true;msg.textContent='שולחים...';msg.className='';
-    fetch("https://formsubmit.co/ajax/"+encodeURIComponent(EMAIL),{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body:JSON.stringify({"שם":n,"טלפון":p,"עמוד":PAGE,"_subject":"פנייה חדשה: תיאום שיחת ייעוץ ("+PAGE+")","_captcha":"false","_template":"table"})})
-    .then(function(r){if(!r.ok)throw 0;return r.json()})
+    sendLead(n,p)
     .then(function(){f.reset();msg.textContent='תודה! קיבלתי את הפרטים ואחזור אליכם בהקדם.';msg.className='ok'})
     .catch(function(){msg.textContent='משהו השתבש בשליחה. אפשר לנסות שוב.';msg.className='err'})
     .then(function(){btn.disabled=false});
