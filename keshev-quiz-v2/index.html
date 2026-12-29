@@ -1310,12 +1310,28 @@ function toggleFaq(el){el.classList.toggle("active")}
   var m=document.getElementById('consult-modal'),f=document.getElementById('consult-form'),msg=document.getElementById('consult-msg');
   var btn=f.querySelector('button.send');
   var GAS_URL="https://script.google.com/macros/s/AKfycbxKMGWBilGjkODlRdkMDtDlMWTnD51tX0lUc_712UMyOlrbgPslFk0ceSDq1M1SjWDMwQ/exec"; /* כתובת ה-Web app של גיליון הגוגל. להדביק כאן פעם אחת, בין המירכאות */
-  function sendLead(n,p){
+  var W3_KEY="f29a8968-05c9-4ec5-a2fa-4ee80ca3c159"; /* מפתח Web3Forms: שולח מייל התראה שנכנס לדואר נכנס */
+  function sendGas(n,p){
     if(!GAS_URL) return Promise.reject(new Error("form address not set"));
     return fetch(GAS_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
       body:JSON.stringify({name:n,phone:p,page:PAGE,website:""})})
     .then(function(r){return r.json()})
     .then(function(j){if(!j||j.ok!==true)throw new Error("not saved");return j});
+  }
+  function sendMail(n,p){
+    return fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({access_key:W3_KEY,subject:"פנייה חדשה: תיאום שיחת ייעוץ ("+PAGE+")",from_name:"אתר גל ליב","שם":n,"טלפון":p,"דף":PAGE,botcheck:""})})
+    .then(function(r){return r.json()})
+    .then(function(j){if(!j||j.success!==true)throw new Error("mail failed");return j});
+  }
+  /* מצליח אם לפחות אחת משתי הדרכים הצליחה (גיליון או מייל) */
+  function sendLead(n,p){
+    return new Promise(function(res,rej){
+      var fails=0;
+      function bad(){fails++;if(fails===2)rej(new Error("both failed"))}
+      sendGas(n,p).then(res,bad);
+      sendMail(n,p).then(res,bad);
+    });
   }
   window.openConsult=function(e){if(e)e.preventDefault();msg.textContent='';msg.className='';m.classList.add('open');setTimeout(function(){document.getElementById('cs-name').focus()},50)};
   window.closeConsult=function(){m.classList.remove('open')};
