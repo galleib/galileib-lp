@@ -564,23 +564,6 @@
         </div>
       </div>
 
-      <!-- Testimonial from Elinore M. -->
-      <div class="mt-10 p-5 md:p-6 rounded-2xl bg-[#EEF5FA] border border-[#A0CBE8]/40 italic text-slate-700 text-lg md:text-xl leading-relaxed">
-        <div class="inline-block mb-4 bg-[#FBEDE7] text-[#C27A66] text-base px-4 py-1 rounded-full not-italic font-semibold">המלצה חמה מהקליניקה</div>
-        <p class="mb-2">
-          "אני רוצה להמליץ מכל הלב על גל לייב שליוותה אותנו במשך שנה בתהליך נוירופידבק בני בן ה-11. הגענו על רקע בעיות קשב וריכוז, לקויות למידה ומצבי חרדה בעצמות משתנה.
-        </p>
-        <p class="mb-2">
-          לאורך כל הדרך הרגשנו שאנחנו בידיים טובות. גל קשובה, עדינה, מכילה ואכפתית, עם הרבה סבלנות ורגישות. היה ברור שהיא רואה את התמונה הרחבה, חושבת על המכלול ומשקיעה מחשבה בבחירת פרוטוקולים המתאימים ביותר. הכל בהתאמה לצרכים ולהתקדמות.
-        </p>
-        <p class="mb-2">
-          מעבר למקצועיות שלה, הרגשנו שיש מולנו מישהי שבאמת אכפת לה, שרואה אותנו המשקיעה מכל הלב."
-        </p>
-        <p class="font-bold text-[#3A6D8C] not-italic text-left pt-1">
-          – אלינור מ. ❤️
-        </p>
-      </div>
-
     </div>
   </section>
 
@@ -1124,7 +1107,6 @@
       const consultHTML = `<div class="bg-[#FFF8F0] p-5 rounded-xl border border-slate-200 mb-6"><strong class="text-[#B4543A] font-bold block mb-2">מתי כדאי לפנות לייעוץ?</strong><ul class="list-disc pr-5 space-y-1 text-slate-700"><li>הקשיים נמשכים יותר מחצי שנה</li><li>הם פוגעים בלימודים או בחברים</li><li>יש מתח חוזר בבית סביב אותם נושאים</li><li>הילד עצמו מתוסכל או אומר שקשה לו</li></ul></div>`;
       const shareText = 'מפת הקשיים והחוזקות מהשאלון של גל לייב\n' + profileTitle.replace('דפוס הערכה: ', '') + '\n\nצעדים למחר בבוקר:\n' + steps.map((x, i) => (i + 1) + '. ' + x).join('\n');
       window.__quizShareText = shareText;
-      const shareHTML = `<div class="flex flex-col sm:flex-row gap-3 justify-center mt-6"><a href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener noreferrer" class="inline-block text-center bg-white border border-slate-300 text-slate-700 font-bold py-2.5 px-5 rounded-xl hover:bg-slate-50 transition">שליחה בוואטסאפ (לבן/בת הזוג או למחנכת)</a><button type="button" onclick="copyQuizSummary(this)" class="bg-white border border-slate-300 text-slate-700 font-bold py-2.5 px-5 rounded-xl hover:bg-slate-50 transition">העתקת הסיכום</button></div>`;
 
       // Extra insights from questions 5-9
       const school = parseInt((document.querySelector('input[name="school"]:checked') || {}).value || 1);
@@ -1207,7 +1189,6 @@
               <p class="text-slate-700 mb-3">רוצים עוד תכנים ועדכונים להורים? אפשר להצטרף לקבוצת הוואטסאפ השקטה שלי.</p>
               <a href="${WHATSAPP_URL}" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#25D366] hover:bg-[#1ebe5b] text-white font-bold py-2.5 px-6 rounded-xl transition">להצטרפות לקבוצת הוואטסאפ</a>
             </div>
-            ${shareHTML}
             <p class="text-base text-slate-400 text-center mt-6">השאלון נכתב על ידי גל לייב, M.A, והוא מיפוי ראשוני והכוונה כללית בלבד.</p>
         </div>
       `;
