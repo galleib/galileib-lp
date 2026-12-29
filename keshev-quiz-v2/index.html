@@ -116,7 +116,7 @@
 <body class="min-h-screen bg-white text-slate-800 selection:bg-[#A0CBE8]/50 selection:text-[#3A6D8C] overflow-x-hidden">
  
   <!-- Hero Section -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-[#A0CBE8]/10 via-white to-white pt-8 pb-4">
+  <section class="relative overflow-hidden bg-gradient-to-b from-[#A0CBE8]/10 via-white to-white pt-8 pb-0">
     <!-- Background Bubbles -->
     <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-50">
       <div class="absolute top-[-10%] left-[-5%] w-96 h-96 bg-[#FAF5F0] rounded-full filter blur-3xl opacity-80 animate-blob"></div>
@@ -153,7 +153,7 @@
         גלו את דפוס הקושי האמיתי של ילדכם
       </h1>
       
-      <p class="text-[#3A6D8C] font-medium mb-10">
+      <p class="text-[#3A6D8C] font-medium mb-4">
         מלאו את השאלון הקצר (כ-2 דקות) וקבלו מפת קשיים אישית, הכוללת טיפ פרקטי לבית והכוונה.
       </p>
 
@@ -171,6 +171,7 @@
 
   <!-- Interactive 8-Question Quiz Section -->
   <section class="py-2 bg-white px-6 text-right">
+    <h2 class="max-w-3xl mx-auto text-center text-2xl md:text-4xl font-bold text-[#E07A5F] mb-4">מלאו את השאלון הקצר</h2>
     <div class="max-w-3xl mx-auto bg-[#FFFDF8] p-5 md:p-8 rounded-3xl shadow-xl border border-[#A0CBE8]/30">
       
       <!-- Step Progress Bar -->
@@ -187,19 +188,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="age" value="5" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">עד גיל 6</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">עד גיל 6</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="age" value="8" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">7 עד 9</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">7 עד 9</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="age" value="11" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">10 עד 13</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">10 עד 13</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="age" value="15" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">14 ומעלה</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">14 ומעלה</span>
             </label>
           </div>
           <div class="mt-6 text-left">
@@ -216,19 +217,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="attention" value="1" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">כמעט ולא מתקשה / מתמודד היטב רוב הזמן</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">כמעט ולא מתקשה / מתמודד היטב רוב הזמן</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="attention" value="2" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">לפעמים מאבד ריכוז, אבל מצליח לחזור לעניינים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">לפעמים מאבד ריכוז, אבל מצליח לחזור לעניינים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="attention" value="3" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">דעתו מוסחת בקלות, דורש תזכורות והשגחה</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">דעתו מוסחת בקלות, דורש תזכורות והשגחה</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="attention" value="4" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">קושי משמעותי מאוד, כל משימה הופכת למאבק מתמשך</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">קושי משמעותי מאוד, כל משימה הופכת למאבק מתמשך</span>
             </label>
           </div>
           <div class="mt-6 text-left">
@@ -248,19 +249,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="executive" value="1" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מתארגן בצורה עצמאית וטובה</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מתארגן בצורה עצמאית וטובה</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="executive" value="2" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">צריך תזכורות פה ושם, אבל בסך הכל מתפקד</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">צריך תזכורות פה ושם, אבל בסך הכל מתפקד</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="executive" value="3" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">נוטה לדחיינות, שוכח חפצים, הכל נעשה ברגע האחרון</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">נוטה לדחיינות, שוכח חפצים, הכל נעשה ברגע האחרון</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="executive" value="4" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">אי סדר מוחלט, תלות מלאה בנו כהורים כדי להתארגן</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">אי סדר מוחלט, תלות מלאה בנו כהורים כדי להתארגן</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -280,19 +281,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="emotion" value="1" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מביע אכזבה אך מתגבר מהר וממשיך הלאה</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מביע אכזבה אך מתגבר מהר וממשיך הלאה</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="emotion" value="2" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">לפעמים כועס או נעלב, דורש מעט זמן להירגע</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">לפעמים כועס או נעלב, דורש מעט זמן להירגע</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="emotion" value="3" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מוצף מהר, בוכה או כועס מאוד, לוקח זמן להרגיע אותו</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מוצף מהר, בוכה או כועס מאוד, לוקח זמן להרגיע אותו</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="emotion" value="4" class="w-4 h-4 text-[#E07A5F] focus:ring-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">התפרצויות זעם קיצוניות, חוסר אונים מול תסכול קטן</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">התפרצויות זעם קיצוניות, חוסר אונים מול תסכול קטן</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -312,19 +313,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="school" value="1" class="w-4 h-4 text-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מצוינת, אין תלונות מצוות בית הספר</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מצוינת, אין תלונות מצוות בית הספר</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="school" value="2" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">סבירה רוב הזמן, למרות שהישגיו לא משקפים את החוכמה שלו</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">סבירה רוב הזמן, למרות שהישגיו לא משקפים את החוכמה שלו</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="school" value="3" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">יש הערות מהמורים על ריחופים, פטפטת או חוסר הגשת עבודות</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">יש הערות מהמורים על ריחופים, פטפטת או חוסר הגשת עבודות</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="school" value="4" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מאבק יומיומי, טלפונים מהמורים, קשיים לימודיים או חברתיים בולטים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מאבק יומיומי, טלפונים מהמורים, קשיים לימודיים או חברתיים בולטים</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -344,19 +345,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="selectQuizCard(this)">
               <input type="radio" name="esteem" value="1" class="w-4 h-4 text-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">עם ביטחון עצמי, מאמין בעצמו וביכולות שלו</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">עם ביטחון עצמי, מאמין בעצמו וביכולות שלו</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="esteem" value="2" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">בסך הכל בסדר, למרות שלעיתים חסר לו מעט ביטחון באתגרים חדשים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">בסך הכל בסדר, למרות שלעיתים חסר לו מעט ביטחון באתגרים חדשים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="esteem" value="3" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">אומר ש"קשה לו יותר מאחרים" ונמנע מהתמודדויות</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">אומר ש"קשה לו יותר מאחרים" ונמנע מהתמודדויות</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="selectQuizCard(this)">
               <input type="radio" name="esteem" value="4" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">ביקורת עצמית קשה, מתסכל את עצמו ("אני טיפש", "אני לא אצליח")</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">ביקורת עצמית קשה, מתסכל את עצמו ("אני טיפש", "אני לא אצליח")</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -376,23 +377,23 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="toggleCard(event, this)">
               <input type="radio" name="duration" value="1" class="w-4 h-4 text-[#E07A5F]" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">בחודשים האחרונים בלבד</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">בחודשים האחרונים בלבד</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="radio" name="duration" value="2" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">בסביבות שנה - שנתיים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">בסביבות שנה - שנתיים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="radio" name="duration" value="3" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">כבר כמה שנים טובות</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">כבר כמה שנים טובות</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="radio" name="duration" value="4" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">מאז ומתמיד זה מלווה אותנו</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">מאז ומתמיד זה מלווה אותנו</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="radio" name="duration" value="5" class="w-4 h-4 text-[#E07A5F]">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold text-emerald-600">הכל תקין, אין קשיים מיוחדים שפוגעים בשגרה</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold text-emerald-600">הכל תקין, אין קשיים מיוחדים שפוגעים בשגרה</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -412,19 +413,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="toggleCard(event, this)">
               <input type="checkbox" name="treatment" value="none" class="w-4 h-4 text-[#E07A5F] rounded" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">אינו מטופל כרגע / לא טופל בעבר</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">אינו מטופל כרגע / לא טופל בעבר</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="treatment" value="therapy" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">הדרכת הורים או טיפול רגשי</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">הדרכת הורים או טיפול רגשי</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="treatment" value="academic" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">הוראה מתקנת או ריפוי בעיסוק</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">הוראה מתקנת או ריפוי בעיסוק</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="treatment" value="meds" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">טיפול תרופתי</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">טיפול תרופתי</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -444,19 +445,19 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition option-card-active" onclick="toggleCard(event, this)">
               <input type="checkbox" name="goal" value="calm" class="w-4 h-4 text-[#E07A5F] rounded" checked>
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">רוגע, שקט בבית והפחתת מריבות וכעסים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">רוגע, שקט בבית והפחתת מריבות וכעסים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="goal" value="grades" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">שיפור יכולת הריכוז, הלמידה והציונים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">שיפור יכולת הריכוז, הלמידה והציונים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="goal" value="confidence" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">חיזוק הביטחון העצמי והאמונה של הילד בעצמו</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">חיזוק הביטחון העצמי והאמונה של הילד בעצמו</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="goal" value="independence" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">פיתוח עצמאות ויכולת התארגנות ללא תלות בהורים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">פיתוח עצמאות ויכולת התארגנות ללא תלות בהורים</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -476,27 +477,27 @@
           <div class="space-y-3">
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="creative" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">יצירתי ובעל דמיון</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">יצירתי ובעל דמיון</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="humor" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">בעל חוש הומור</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">בעל חוש הומור</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="energy" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">אנרגטי ונלהב</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">אנרגטי ונלהב</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="empathy" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">רגיש ואכפתי כלפי אחרים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">רגיש ואכפתי כלפי אחרים</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="curious" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">סקרן ואוהב לגלות</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">סקרן ואוהב לגלות</span>
             </label>
             <label class="flex items-center gap-3 bg-white p-4 rounded-xl border border-slate-200 hover:border-[#E07A5F] cursor-pointer transition" onclick="toggleCard(event, this)">
               <input type="checkbox" name="strengths" value="hands" class="w-4 h-4 text-[#E07A5F] rounded">
-              <span class="text-slate-700 text-lg md:text-lg font-semibold">טוב בספורט, במוזיקה או בעבודת ידיים</span>
+              <span class="text-slate-700 text-lg md:text-xl font-semibold">טוב בספורט, במוזיקה או בעבודת ידיים</span>
             </label>
           </div>
           <div class="mt-6 flex justify-between flex-row-reverse">
@@ -534,14 +535,14 @@
 
   <!-- Personal Story Section (גל לייב) -->
   <section class="py-6 px-6 max-w-3xl mx-auto">
-    <div class="bg-[#FFFDF8] p-6 md:p-8 rounded-3xl shadow-md border border-slate-100 text-right">
+    <div class="text-right">
       <h3 class="text-xl md:text-2xl font-bold text-[#3A6D8C] mb-6 pr-3 border-r-4 border-[#E07A5F] inline-block">
         מסע שהפך לשליחות מקצועית
       </h3>
 
       <div class="flex flex-col md:flex-row items-center md:items-stretch gap-6">
         <!-- Text Content with full width matching rest of text -->
-        <div class="space-y-3 text-slate-700 text-lg md:text-lg leading-relaxed flex-1">
+        <div class="space-y-3 text-slate-700 text-lg md:text-xl leading-relaxed flex-1">
           <p>
             שמי <strong>גל לייב (M.A)</strong>, והחיבור שלי לעולם האימון המוחי התחיל דווקא בבית. כמורה ואמא לילדה שהתמודדה עם קשיי קשב ולקויות למידה, חיפשתי דרכים לעזור לה. לאחר שניסינו גישות שונות, נחשפתי לנוירופידבק ולאפשרות לעבוד ישירות עם מנגנוני הפעילות והוויסות של המוח.
           </p>
@@ -564,7 +565,7 @@
       </div>
 
       <!-- Testimonial from Elinore M. -->
-      <div class="mt-10 p-5 md:p-6 rounded-2xl bg-[#EEF5FA] border border-[#A0CBE8]/40 italic text-slate-700 text-lg md:text-lg leading-relaxed">
+      <div class="mt-10 p-5 md:p-6 rounded-2xl bg-[#EEF5FA] border border-[#A0CBE8]/40 italic text-slate-700 text-lg md:text-xl leading-relaxed">
         <div class="inline-block mb-4 bg-[#FBEDE7] text-[#C27A66] text-base px-4 py-1 rounded-full not-italic font-semibold">המלצה חמה מהקליניקה</div>
         <p class="mb-2">
           "אני רוצה להמליץ מכל הלב על גל לייב שליוותה אותנו במשך שנה בתהליך נוירופידבק בני בן ה-11. הגענו על רקע בעיות קשב וריכוז, לקויות למידה ומצבי חרדה בעצמות משתנה.
@@ -596,7 +597,7 @@
           לתיאום שיחת יעוץ ללא עלות
         </a>
       </div>
-      <div class="mt-3 flex items-center justify-center gap-1 text-base text-slate-500">
+      <div class="mt-3 flex items-center justify-center gap-1 text-slate-500 text-lg md:text-xl">
         <i data-lucide="lock" class="w-3.5 h-3.5 text-[#A0CBE8]"></i>
         <span>שיחת הייעוץ והבדיקה היא ללא כל התחייבות כספית.</span>
       </div>
@@ -622,7 +623,7 @@
         כיצד אימון מוחי (נוירופידבק) עובד בעצם?
       </h3>
 
-      <div class="space-y-3 text-slate-700 text-lg md:text-lg leading-relaxed text-right">
+      <div class="space-y-3 text-slate-700 text-lg md:text-xl leading-relaxed text-right">
         <p>
           הפרעת קשב אינה קשורה רק להתנהגות או לכוח רצון. היא קשורה גם לאופן שבו המוח מנהל תהליכים כמו קשב, ויסות עצמי, שליטה בדחפים והתארגנות.
         </p>
@@ -637,7 +638,7 @@
         </p>
       </div>
 
-      <div class="mt-6 space-y-4 text-slate-700 text-lg md:text-lg leading-relaxed text-right border-t border-slate-200 pt-6">
+      <div class="mt-6 space-y-4 text-slate-700 text-lg md:text-xl leading-relaxed text-right border-t border-slate-200 pt-6">
         <h4 class="text-lg font-bold text-[#3A6D8C] mb-2">מה עושים במהלך האימון?</h4>
         <p>במהלך האימון משלבים מספר טכניקות שמטרתן לסייע למוח לשפר את יכולות הוויסות, הקשב והריכוז:</p>
         <ul class="list-disc list-inside space-y-1.5 pr-4 mb-3">
@@ -662,7 +663,7 @@
       <h3 class="text-xl md:text-2xl font-bold text-[#3A6D8C] mb-2 pr-3 border-r-4 border-[#E07A5F]">
         הסבר קצר ופשוט על אימון מוחי
       </h3>
-      <p class="text-slate-700 mb-6 text-lg md:text-lg leading-relaxed">
+      <p class="text-slate-700 mb-6 text-lg md:text-xl leading-relaxed">
         הרבה הורים שומעים את המושג "נוירופידבק" או "אימון המוח" ולא באמת מבינים מה זה אומר בפועל. הסרטון הקצר והאינטראקטיבי הבא יעשה לכם סדר, בלי מונחים מסובכים ובלי הבטחות ריקות.
       </p>
 
@@ -689,66 +690,66 @@
       <div class="space-y-4">
         <!-- Question 1 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>איך משנים את פעילות המוח?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             הילד חובש כובע חיישנים קליל ולא פולשני שרק מודד ורושם את גלי המוח שלו. במהלך האימון הוא צופה בסרט כשהוא מרוכז - הסרט רץ בצורה חלקה. כשרמת הריכוז יורדת המסך הופך לכהה יותר. לאחר מספר אימונים המוח לומד כיצד לשנות את עצמו. כאשר מתרגלים זאת מספר פעמים, המוח יוכל לשחזר את הדפוס הזה ביומיום.
           </div>
         </div>
 
         <!-- Question 2 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>האם זה בטוח או שיש לזה קרינה או השפעה מזיקה?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             זה בטוח לחלוטין! החיישנים אינם מחדירים שום קרינה או חומר אל תוך המוח. הם מתפקדים אך ורק כמכשיר "מקשיב" (כמו סטטוסקופ) שרק מודד את הפעילות החשמלית הטבעית של המוח.
           </div>
         </div>
 
         <!-- Question 3 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>מאיזה גיל אפשר להתחיל את האימון?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             האימונים מתאימים במיוחד לילדים החל מגיל 7 ומעלה, ועד לבני נוער ומבוגרים. בגילאים אלו מערכת העצבים כבר מספיק בשלה כדי להפיק את המרב מהלמידה המוחית בצורה משמעותית ויציבה.
           </div>
         </div>
 
         <!-- Question 4 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>תוך כמה זמן רואים שינוי בבית או בבית הספר?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             שינויים התנהגותיים מתחילים להיראות בדרך כלל לאחר כ-10 עד 15 מפגשים. כדי לקבע את ההישגים ולהבטיח שהשינוי יישאר לטווח ארוך, תוכנית אימון מקיפה נמשכת בדרך כלל בין 30 ל-40 מפגשים.
           </div>
         </div>
         
         <!-- Question 5 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>האם כל ילד שיודע מה צריך לעשות באמת מסוגל לבצע?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             לא. אצל ילדים רבים עם הפרעת קשב קיים פער בין הידיעה לבין היכולת לבצע. הקושי אינו בהבנת המשימה אלא בתפקודים הניהוליים, האחראים על תכנון, התחלת משימות, התמדה וארגון.
           </div>
         </div>
         
         <!-- Question 6 -->
         <div class="faq-item bg-[#FAF5F0] rounded-2xl border border-slate-200/60 overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
-          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-lg pointer-events-none">
+          <button class="w-full p-5 text-right font-bold text-[#3A6D8C] flex justify-between items-center text-lg md:text-xl pointer-events-none">
             <span>האם אפשר לשפר את התפקודים הניהוליים?</span>
             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#E07A5F] transform transition-transform duration-300"></i>
           </button>
-          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-lg leading-relaxed">
+          <div class="faq-answer px-5 pb-5 text-slate-700 text-lg md:text-xl leading-relaxed">
             כן. בהתאם למקור הקושי ניתן לשלב אסטרטגיות למידה, הדרכת הורים, התאמות בבית הספר, טיפול תרופתי במידת הצורך, וכן התערבויות כמו נוירופידבק וביופידבק כחלק מתוכנית טיפול מותאמת אישית. שילוב הגישות וההתאמה האישית הם המפתח להשגת התוצאות הטובות ביותר.
           </div>
         </div>
@@ -769,7 +770,7 @@
           לתיאום שיחת יעוץ ללא עלות
         </a>
       </div>
-      <div class="mt-3 flex items-center justify-center gap-1 text-base text-slate-500">
+      <div class="mt-3 flex items-center justify-center gap-1 text-slate-500 text-lg md:text-xl">
         <i data-lucide="lock" class="w-3.5 h-3.5 text-[#A0CBE8]"></i>
         <span>שיחת הייעוץ והבדיקה היא ללא כל התחייבות כספית.</span>
       </div>
@@ -779,7 +780,7 @@
   <!-- Cute Animals Giphy Grid -->
   <section class="py-8 bg-white text-center border-b border-[#A0CBE8]/10">
     <div class="max-w-3xl mx-auto px-6">
-      <h4 class="text-lg md:text-lg font-bold text-[#3A6D8C] mb-8 flex items-center justify-center gap-2">
+      <h4 class="text-lg md:text-xl font-bold text-[#3A6D8C] mb-8 flex items-center justify-center gap-2">
         <span>קצת רוגע וחיוך בדרך לפתרון:</span>
         <i data-lucide="sparkles" class="w-5 h-5 text-[#E07A5F]"></i>
       </h4>
@@ -1163,8 +1164,8 @@
       const nfFit = 'בניגוד לגישות המתמקדות אך ורק בהוראות מילוליות או בהקניית הרגלים (שקשה ליישם בזמן עומס או קשב ירוד), אימון מוחי מתמקד במקור: הוא מסייע למערכת העצבים ללמוד לווסת את הפעילות החשמלית שלה בצורה יעילה יותר. דרך חזרה ותרגול מול מסך (משוב חיובי בזמן אמת), המוח לומד "איך זה מרגיש" להישאר ממוקד ורגוע, ובונה נתיבים עצביים יציבים יותר שמקלים על תפקוד עצמאי ביומיום מבלי להישען רק על מאמץ מודע כבד.';
 
       const nfSection = tooYoung
-        ? `<p class="text-[#3A6D8C] font-medium text-lg md:text-lg"><strong class="text-[#3A6D8C] font-bold block mb-2">לגבי אימון מוחי בגיל הזה</strong>בגילאים הצעירים אנחנו לא ממליצים על אימון מוחי, כי מערכת העצבים עדיין בהתפתחות מהירה. מה שכן אפשר לעשות כבר עכשיו: שגרה קבועה, משחק וחוויות הצלחה קטנות. כשהילד יגיע לגיל ${MIN_AGE}, אפשר לחזור ולבדוק התאמה.</p>`
-        : `<p class="text-[#3A6D8C] font-medium text-lg md:text-lg"><strong class="text-[#3A6D8C] font-bold block mb-2">כיצד אימון מוחי עשוי לתרום?</strong>${nfFit}</p>`;
+        ? `<p class="text-[#3A6D8C] font-medium text-lg md:text-xl"><strong class="text-[#3A6D8C] font-bold block mb-2">לגבי אימון מוחי בגיל הזה</strong>בגילאים הצעירים אנחנו לא ממליצים על אימון מוחי, כי מערכת העצבים עדיין בהתפתחות מהירה. מה שכן אפשר לעשות כבר עכשיו: שגרה קבועה, משחק וחוויות הצלחה קטנות. כשהילד יגיע לגיל ${MIN_AGE}, אפשר לחזור ולבדוק התאמה.</p>`
+        : `<p class="text-[#3A6D8C] font-medium text-lg md:text-xl"><strong class="text-[#3A6D8C] font-bold block mb-2">כיצד אימון מוחי עשוי לתרום?</strong>${nfFit}</p>`;
       const extrasHTML = extras.length
         ? `<div class="mb-6"><strong class="text-slate-800 font-bold block mb-2">מה עוד עלה מהתשובות שלכם:</strong><ul class="list-disc pr-5 space-y-2 text-slate-700">${extras.map(e => '<li>' + e + '</li>').join('')}</ul></div>`
         : '';
@@ -1178,7 +1179,7 @@
         </div>
         <h3 class="text-2xl md:text-3xl font-bold text-[#3A6D8C] text-center mb-8">מפת הקשיים והחוזקות שלכם מוכנה</h3>
         
-        <p class="text-lg md:text-lg text-slate-500 mb-6 text-center font-medium px-4">* הדרגות מבוססות על התשובות שלכם בלבד, והן אינן מדידה או אבחון.</p>
+        <p class="text-lg md:text-xl text-slate-500 mb-6 text-center font-medium px-4">* הדרגות מבוססות על התשובות שלכם בלבד, והן אינן מדידה או אבחון.</p>
 
         <!-- Metrics Cards Design -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
@@ -1201,7 +1202,7 @@
             <p class="text-slate-600 text-center mb-4 italic">${mirrorText}</p>
             <h3 class="text-xl md:text-2xl font-bold text-slate-800 mb-6 text-center">${profileTitle}</h3>
             
-            <p class="mb-6 text-lg md:text-lg"><strong class="text-slate-800 font-bold">ההבנה שמשנה את התמונה:</strong> ${profileDesc}</p>
+            <p class="mb-6 text-lg md:text-xl"><strong class="text-slate-800 font-bold">ההבנה שמשנה את התמונה:</strong> ${profileDesc}</p>
             
             <div class="bg-[#FAF5F0] p-5 rounded-xl border border-slate-200 mb-6">
               <strong class="text-[#3A6D8C] font-bold block mb-2">טיפ מעשי לבית:</strong>
