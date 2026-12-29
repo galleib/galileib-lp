@@ -1309,7 +1309,7 @@ function toggleFaq(el){el.classList.toggle("active")}
   var EMAIL="info@galileib.com", PAGE="שאלון קשב אינטראקטיבי";
   var m=document.getElementById('consult-modal'),f=document.getElementById('consult-form'),msg=document.getElementById('consult-msg');
   var btn=f.querySelector('button.send');
-  var GAS_URL=""; /* כתובת ה-Web app של גיליון הגוגל. להדביק כאן פעם אחת, בין המירכאות */
+  var GAS_URL="https://script.google.com/macros/s/AKfycbxKMGWBilGjkODlRdkMDtDlMWTnD51tX0lUc_712UMyOlrbgPslFk0ceSDq1M1SjWDMwQ/exec"; /* כתובת ה-Web app של גיליון הגוגל. להדביק כאן פעם אחת, בין המירכאות */
   function sendLead(n,p){
     if(!GAS_URL) return Promise.reject(new Error("form address not set"));
     return fetch(GAS_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
